@@ -1,3 +1,5 @@
+# Requires matplotlib
+
 import turtle
 import math
 import os
